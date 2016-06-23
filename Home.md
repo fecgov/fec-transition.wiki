@@ -9,10 +9,14 @@ This lasting change is only achievable a small step at a time.
 # Phases
 
 ## Current State
+![current-state](https://github.com/18F/fec-transition/blob/master/current-state.jpg)
 
 
 ## Step 1: Training
+![training](https://github.com/18F/fec-transition/blob/master/training.jpg)
 
 ## Step 2: Hands On Execution
+![hands-on-execution](https://github.com/18F/fec-transition/blob/master/hands-on-execution.jpg)
 
 ## Step 3: Full Execution
+![full-execution](https://github.com/18F/fec-transition/blob/master/full-execution.jpg)
