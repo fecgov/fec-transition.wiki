@@ -4,7 +4,7 @@ Over the course of the past couple years 18F has been working with the FEC to re
 
 However, there will still be work left to be done and 18F will need to transition the work back to the FEC.  A critical component of this transition is ensuring that the FEC is in a position to continue the work 18F has started in delivering a user centered experience using open source technologies.
 
-This lasting change is only achievable a small step at a time.
+This lasting change is only achievable a small step at a time.  In the following diagrams &#x1F534
 
 ## Current State and Vision - Core Team
 ![current-state](https://github.com/18F/fec-transition/blob/master/wiki/current-state.jpg)
