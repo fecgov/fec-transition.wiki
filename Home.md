@@ -43,6 +43,8 @@ Once the core team is identified, 18F will provide structured training to those 
 
 After shadowing the 18F product teams, the core team members will then become the primary leaders of the team.  Product prioritization, user research, usability testing and synthesis would be owned by the core team members.  The 18F folks that were serving in those roles would continue to be members of the team but now assume more of a support role for the core members.  The 18F developers would be taking their cue from the core team members.
 
+Also note that during this time, the PO team is now a integral part of the product team and stakeholders and the product team interact directly with each other.
+
 ### Step 3: Full Execution
 ![full-execution](https://github.com/18F/fec-transition/blob/master/wiki/full-execution.jpg)
 
