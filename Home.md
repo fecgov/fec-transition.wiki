@@ -27,7 +27,7 @@ This core team would consist of:
 
 The following role description have been developed so that the FEC can evaluate which roles can be filled from folks already at the agency as opposed to those that should be filled externally.
 
-Product Placeholder
+[Product Role Description](https://github.com/18F/fec-transition/wiki/Product-Role-Description)
 
 Design Placeholder(s)
 
