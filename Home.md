@@ -28,7 +28,9 @@ This core team would consist of:
 The following role description have been developed so that the FEC can evaluate which roles can be filled from folks already at the agency as opposed to those that should be filled externally.
 
 Product Placeholder
+
 Design Placeholder(s)
+
 Technical Lead Placeholder
 
 ## Phases
