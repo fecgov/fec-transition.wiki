@@ -31,7 +31,7 @@ The following role description have been developed so that the FEC can evaluate 
 
 Design Placeholder(s)
 
-Technical Lead Placeholder
+[Technical Lead Role Description](https://github.com/18F/fec-transition/wiki/Technical-Role-Description)
 
 ## Phases
 
