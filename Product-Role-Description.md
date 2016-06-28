@@ -21,49 +21,48 @@ Once the vision or roadmap has been defined, the product lead then drives the ex
 # A Sprint in the Life Of A Product Lead
 
 ## Day 1:
-Sprint Planning
+- Sprint Planning
 
 ## Day 2:
-Daily Standup
-User Story kick-off
+- Daily Standup
+- User Story kick-off
 
 ## Day 3:
-Daily Standup
-User Story kick-off
-Roadmap discussions/investigation
+- Daily Standup
+- User Story kick-off
+- Roadmap discussions/investigation
 
 ## Day 4:
-Daily Standup
-Stakeholder sync-ups
-Story Creation
+- Daily Standup
+- Stakeholder sync-ups
+- Story Creation
 
 ## Day 5:
-Usability testing & synthesis
-Daily Standup
-SoS Sync-ups
-Story Creation
+- Usability testing & synthesis
+- Daily Standup
+- SoS Sync-ups
+- Story Creation
 
 ## Day 6:
-Mid sprint checkpoint
-Daily Standup
-Backlog Grooming
+- Mid sprint checkpoint
+- Daily Standup
+- Backlog Grooming
 
 ## Day 7:
 Daily Standup
 
 ## Day 8:
-Daily Standup
-Story Creation
-Demo/Release prep
+- Daily Standup
+- Story Creation
+- Demo/Release prep
 
 ## Day 9:
-Usability testing & synthesis
-Daily Standup
-Demo/Release prep
-Story Creation
-
+- Usability testing & synthesis
+- Daily Standup
+- Demo/Release prep
+- Story Creation
 
 ## Day 10:
-Demo 
-Retro
+- Demo 
+- Retro
 
