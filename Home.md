@@ -47,6 +47,8 @@ After shadowing the 18F product teams, the core team members will then become th
 
 Also note that during this time, the PO team is now a integral part of the product team and stakeholders and the product team interact directly with each other.
 
+During this phase (or even earlier), the developers that will replace the 18F developers should be identified and brought on board.
+
 ### Step 3: Full Execution
 ![full-execution](https://github.com/18F/fec-transition/blob/master/wiki/full-execution.jpg)
 
