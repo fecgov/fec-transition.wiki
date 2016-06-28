@@ -20,6 +20,7 @@ Once a project has been initiated, a technical lead guides contractors and staff
  - Compliance and Security coordination
 - Objective 3: Execution
  - Guidance and training
+ - Reliability oversight and monitoring
  - Quality oversight and monitoring
  - Compliance oversight and monitoring
 - Objective 4: Legacy decommissioning / modernization
