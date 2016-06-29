@@ -34,7 +34,7 @@ Once a project has been initiated, a technical lead guides contractors and staff
 
 To keep projects running smoothly, the technical lead must bridge the gap between various teams supporting the project, such as infrastructure, acquisitions, security, program management, etc... They must also be constantly seeking to iteratively improve their own work and that of their teams over time.
 
-The technical lead should embody the following characteristics that form the foundation of modern DevOps practice:
+The technical lead should embody the following characteristics that form the foundation of modern **DevOps** practice:
 
 1. **Culture** - Evangelize and help create a culture of trust and cross-functional collaboration built on transparency, standards over dictation, and shared services.
 2. **Lean** - Help the organization improve processes and eliminate waste, by providing oversight, helping streamline acquisitions, eliminating uneeded systems and services, and focusing on efficiently adapting to change.
