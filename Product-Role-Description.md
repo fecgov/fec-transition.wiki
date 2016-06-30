@@ -21,7 +21,7 @@ Once the vision or roadmap has been defined, the product lead then drives the ex
 # A Sprint in the Life Of A Product Lead
 Sprints are a fundamental practice of Agile teams practicing Scrum or Scrumban.  This is a timebox (many teams start with 2 weeks, some highly advanced teams scale it down to 1 week) during which the team identifies a set of functionality (user stories) that they want to deliver at the end of the sprint.  Having this common goal helps the team focus their efforts for the sprint duration.
 
-The product lead, on the other hand, has to split their time between helping the team tactically execute during the sprint as well as preparing for the next sprint as well as looking strategically further onwards.
+The product lead, on the other hand, has to split their time between helping the team tactically execute during the sprint as well as preparing for the next sprint or looking strategically further onwards.
 
 The following is a description of a typical sprint for a product lead showing how they split their time.  
 
