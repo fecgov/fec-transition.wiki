@@ -4,12 +4,17 @@ A designer is part strategist, detective, problem solver, and quality assurance 
 Design should both inform the product strategy and be informed by it, and designers should be  active contributors in crafting this strategy. Designers are critical in translating the big picture vision to it’s execution through the experience, and in contributing user data back to the strategy. 
 
 ## Capabilities
-The following disciplines span the skill sets a designer might possess, or specialize in:
-* **Interaction design:** information architecture, maps and models, interaction patterns, and flows
-* **Front end design:** rapid prototypes and accessible HTML, CSS, and JavaScript
-* **Visual design:** branding and identity, visual systems and libraries, infographics, and illustration
-* **Content design:** editorial planning, writing, editing, storytelling, and governance strategy
-* **Research design:** user studies, interviews, personas, usability testing, analytics research and discovery workshops
+The following sub-disciplines of experience design span the skill sets a designer might possess, or specialize in:
+
+**Interaction design:** information architecture, maps and models, interaction patterns, and flows
+
+**Front end design:** rapid prototypes and accessible HTML, CSS, and JavaScript
+
+**Visual design:** branding and identity, visual systems and libraries, infographics, and illustration
+
+**Content design:** editorial planning, writing, editing, storytelling, and governance strategy
+
+**Research design:** user studies, interviews, personas, usability testing, analytics research and discovery workshops
 
 
 # Key Objectives
@@ -42,7 +47,9 @@ The following disciplines span the skill sets a designer might possess, or speci
 
 # A Sprint in the life of a designer
 **Discovery:** We learn about the problem, identify user needs, and brainstorm possible solutions.  
+
 **Exploration & prototyping:** We define experience and design principles, set a direction, and create prototypes.
+
 **Validation & feedback:** We validate our initial hypotheses through testing, gather feedback, and continually refine our work. 
 
 
