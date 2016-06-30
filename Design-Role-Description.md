@@ -18,27 +18,27 @@ The following sub-disciplines of experience design span the skill sets a designe
 
 
 # Key Objectives
-- Objective 1: Understand
+- Objective 1: **Understand**
  - Conduct research to understand your users’ needs
  - Identify opportunities for improvement
  - Help establish a long-term product vision
  - Learn from analytics and quantitative data sources
 
-- Objective 2: Explore 
+- Objective 2: **Explore**
  - Scope features and priorities
  - Articulate a vision for the product experience
  - Map out potential solutions and barriers to success
  - Create working prototypes
  - Validate design with real users 
 
-- Objective 3: Collaborate
+- Objective 4: **Collaborate**
  - Lead workshops and facilitate design discussions with stakeholders and users
  - Effectively manage subject matter expert knowledge, stakeholder feedback, and organizational requirements while staying true to user needs
  - Define, implement and maintain design and editorial standards
  - Focus on ways to build trust with the public
  - Present information clearly and concisely
 
-- Objective 3: Build
+- Objective 5: **Build**
  - Craft functional, beautiful prototypes
  - Plan and launch pilot programs
  - Solicit feedback and iterate quickly
