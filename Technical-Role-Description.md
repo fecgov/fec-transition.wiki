@@ -4,7 +4,7 @@ A technical lead is responsible for guiding the technical requirements, processe
 
 A technical lead should have a broad depth of technical knowledge, a love for exploratory research, and the ability to convey complex technical concepts and processes to diverse stakeholders through easy to understand communication.
 
-They are responsible for defining the technologies and infrastructure used, guiding development and administration processes, and helping stakeholders understand potential solutions to problems from the perspective of the ever-changing technology landscape.
+They are responsible for defining the technologies and infrastructure used, guiding development and administration processes, and helping stakeholders understand potential solutions, risks, and costs from the perspective of the ever-changing technology landscape.
 
 Once a project has been initiated, a technical lead guides contractors and staff, and oversees technical deliverables to ensure projects are focused on quality product and are delivered in a consistent and compliant manner.
 
