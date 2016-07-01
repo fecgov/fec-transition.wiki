@@ -6,17 +6,24 @@ They are responsible for defining a vision for a product; working with users, ke
 Once the vision or roadmap has been defined, the product lead then drives the execution to ensure the right product is built the right way
 
 # Key Objectives
-- Objective 1: Define a Vision for the Product
- - Strategist
+- Objective 1: **Define a Vision for the Product**
+At the onset of a project, the product lead ensures that the problem statement and users' needs are well understood. To do so, a product lead develops a strategy to surface that information as efficiently as possible.  They work closely with designers to facilitate workshops, conduct user research to develop a deep understanding of the problem space to be addressed.
+
+A vision for the solution to address those users' unmet needs is needed.  Product leads a 
+
+
+
+ - ~Strategist~
  - Advocate for the user experience
  - Bridge the team and stakeholders
-- Objective 2: Foster Strong Teams 
- - Enable teams
- - Fill gaps
-- Objective 3: Execution
+- Objective 2: **Execution**
  - Communicator
  - Agilist
  - Risk management
+- Objective 3: **Foster Strong Teams** 
+ - Enable teams
+ - Fill gaps
+
 
 # A Sprint in the Life Of A Product Lead
 Sprints are a fundamental practice of Agile teams practicing Scrum or Scrumban.  This is a timebox (many teams start with 2 weeks, some highly advanced teams scale it down to 1 week) during which the team identifies a set of functionality (user stories) that they want to deliver at the end of the sprint.  Having this common goal helps the team focus their efforts for the sprint duration.
