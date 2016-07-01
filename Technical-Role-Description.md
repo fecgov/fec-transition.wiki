@@ -13,7 +13,8 @@ Once a project has been initiated, a technical lead guides contractors and staff
 - Objective 1: **Research and Solutions**
  - Requirements gathering
  - Technical exploration
- - Technical discussion and solutions proposals to stakeholders
+ - Communicate solutions and thier associated risks and costs
+ - Empower stakeholders to make informed decisions
 - Objective 2: **Implementation and Process planning**
  - Architecture documentation
  - Infrastructure and software planning / acquisition coordination
