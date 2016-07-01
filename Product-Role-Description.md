@@ -53,7 +53,7 @@ The following is a description of a typical sprint for a product lead showing ho
 ## Day 5:
 - _Usability testing & synthesis_: Usability testing should occur early enough in the sprint such that any urgent findings can be incorporated into the next sprints's scope.
 - _Daily Standup_: It's called _daily_ for a reason ;)
-- _SoS Sync-ups_: When multiple teams are working on a particular product the _S_crum _o_f _S_crums is a meeting where the leads from each product team get together.  They discuss any risks to dependencies they have of each other's teams for the current sprint but also discuss the targeted scope of the next sprint to identify dependencies for that script.
+- _SoS Sync-ups_: When multiple teams are working on a particular product the <strong>S</strong>crum <strong>o</strong>f <strong>S</strong>crums is a meeting where the leads from each product team get together.  They discuss any risks to dependencies they have of each other's teams for the current sprint but also discuss the targeted scope of the next sprint to identify dependencies for that script.
 - _Story Creation_: Coming out of prioritization discussion and usability testing, the product lead can now begin to create stories that would be candidates for the next sprint.
 
 ## Day 6:
