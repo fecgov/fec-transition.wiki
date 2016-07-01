@@ -18,8 +18,7 @@ Once a project has been initiated, a technical lead guides contractors and staff
 - Objective 2: **Implementation and Process planning**
  - Architecture documentation
  - Infrastructure and software planning / acquisition coordination
- - Development and administrative processes
- - Development communication and collaboration strategy
+ - Coordinate development processes, communication, and collaboration strategy
  - Compliance and Security coordination
 - Objective 3: **Execution**
  - Guidance and training
