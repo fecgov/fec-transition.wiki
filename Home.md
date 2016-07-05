@@ -29,7 +29,7 @@ The following role description have been developed so that the FEC can evaluate 
 
 [Product Role Description](https://github.com/18F/fec-transition/wiki/Product-Role-Description)
 
-Design Placeholder(s)
+[Design Description](https://github.com/18F/fec-transition/wiki/Design-Role-Description)
 
 [Technical Lead Role Description](https://github.com/18F/fec-transition/wiki/Technical-Role-Description)
 
