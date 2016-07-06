@@ -27,9 +27,11 @@ This core team would consist of:
 
 The following role description have been developed so that the FEC can evaluate which roles can be filled from folks already at the agency as opposed to those that should be filled externally.
 
-[Product Role Description](https://github.com/18F/fec-transition/wiki/Product-Role-Description)
+[Content Role Description](https://github.com/18F/fec-transition/wiki/Content-Role-Description)
 
-[Design Description](https://github.com/18F/fec-transition/wiki/Design-Role-Description)
+[Design Role Description](https://github.com/18F/fec-transition/wiki/Design-Role-Description)
+
+[Product Role Description](https://github.com/18F/fec-transition/wiki/Product-Role-Description)
 
 [Technical Lead Role Description](https://github.com/18F/fec-transition/wiki/Technical-Role-Description)
 
