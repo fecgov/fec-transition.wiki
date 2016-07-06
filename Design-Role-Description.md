@@ -45,7 +45,7 @@ The following sub-disciplines of experience design span the skill sets a designe
  - Reuse code and design assets whenever possible
  - Engage and contribute to the open source community
 
-# A Sprint in the life of a designer
+# A Sprint in the Life of a Designer
 **Discovery:** We learn about the problem, identify user needs, and brainstorm possible solutions.  
 
 **Exploration & prototyping:** We define experience and design principles, set a direction, and create prototypes.
