@@ -1,7 +1,7 @@
 # Role Summary
 A content lead is an editor and a strategist. With an aptitude for problem solving and big-picture thinking, the content lead sets direction, formulates plans and helps execute audience-centered content design across the organization.
 
-Content plays an active role in product strategy, and the content lead ensures that all proposed and published content maps to broad vision. They ensures that vision turns into audience-centered execution. In doing so, their work spans teams and disciplines. The content lead continually improves their own work and the work of other content managers. 
+Content plays an active role in product strategy, and the content lead ensures that all proposed and published content maps to a broad vision. They ensure that vision turns into audience-centered execution. In doing so, their work spans teams and disciplines. The content lead continually improves their own work and the work of other content managers. 
 
 # Key Principles
 A content lead is a master of language, but their duties don't generally include day-to-day copywriting. They shape organizational content strategy and act as the guardian of unified, consistent style. They understand that content must be consistent but that style shouldn't be prescriptive: Guides must evolve to meet changing and newly identified audience needs. 
