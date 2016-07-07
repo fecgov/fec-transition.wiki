@@ -6,7 +6,7 @@ Content plays an active role in product strategy, and the content lead ensures t
 # Key Principles
 A content lead is a master of language, but their duties don't generally include day-to-day copywriting. They shape organizational content strategy and act as the guardian of unified, consistent style. They understand that content must be consistent but that style shouldn't be prescriptive: Guides must evolve to meet changing and newly identified audience needs. 
 
-The content lead ensures all content adheres to a unified style, and they shepherd content managers through drafting, editing and publication processes. They are empathetic and flexible (not prescriptivists), but they are sticklers for the following principles: 
+The content lead ensures all content adheres to a unified style, and they shepherd content managers through drafting, editing and publication processes. They champion the following principles: 
 
 * **Consistency and clarity:** Ease the audience's cognitive load by using consistent language, plain language and active voice. Technical terms are fine (and necessary), but eliminate synonyms. Use the glossary to define technical terms. 
 * **Brevity:** Keep pages and sentences short. Limit the number of ideas contained within each.
