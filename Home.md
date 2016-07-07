@@ -55,3 +55,10 @@ During this phase (or even earlier), the developers that will replace the 18F de
 ![full-execution](https://github.com/18F/fec-transition/blob/master/wiki/full-execution.jpg)
 
 Once the 18F product teams ramp down at the end of the engagement, the core team will then be leading a team comprised entirely of FEC folks and contractors.  During the first few <<X amount>> there should be an available set of 18F folks that the core team could consult with as they execute on the projects.
+
+### Proposed Durations of each Step
+|Step|Sprints|Duration|
+|---|---|---|
+|1. Training| 3-4 sprints | 1.5 - 2 months |
+|2. Hands On Execution | 4-6 sprints | 2-3 months |
+|3. Full Execution | 4-6 sprints | 2-3 months (advisory) |
