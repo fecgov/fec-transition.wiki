@@ -8,7 +8,7 @@ A content lead is a master of language, but their duties don't generally include
 
 The content lead ensures all content adheres to a unified style, and they shepherd content managers through drafting, editing and publication processes. They champion the following principles: 
 
-* **Consistency and clarity:** Ease the audience's cognitive load by using consistent language, plain language and active voice. Technical terms are fine (and necessary), but eliminate synonyms. Use the glossary to define technical terms. 
+* **Consistency and clarity:** Ease the audience's cognitive load by using consistent language, plain language and active voice. Technical and legal terms are necessary for precision, but synonyms make content more difficult to understand.
 * **Brevity:** Keep pages and sentences short. Limit the number of ideas contained within each.
 * **Singularity:** Ensure information exists in only one place. Keep content in a tightly monitored, audience-centered information architecture.
 * **Accuracy:** Foster in readers a sense of confidence that the content they encounter is complete, up to date and never contradicted. 
