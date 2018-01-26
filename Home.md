@@ -25,61 +25,61 @@ Python
 * SQLAlchemy ORM
 * Celery framework
 
-### Front-end
+#### Front-end
 * JavaScript
 * How to manage the pattern library and add/edit/remove components, along with updating style dependencies from `fec-cms`
 * Differences between Django templates and Jinja templates, along with configuration and base template location hierarchy
 
-### Database/Back-end
+#### Database/Back-end
 * SQL
 * PostgreSQL
 
-### Source Control
+#### Source Control
 * Git
 * GitHub
 * GitHub https://github.com/18F/fec-transition/issues/155
 
-### DevOps
+#### DevOps
 * Cloud.gov - deploying apps, updating services and credentials
 
 ### Content
-### Style guide
+#### Style guide
 * Copyediting based on the guide
 * Managing the guide
-### Collaborating with designers
+#### Collaborating with designers
 * Generating new ways of presenting information visually
 * Working content into a usability testing plan
 * Identifying work that requires collaboration/support from other designers and planning requests accordingly 
-### Managing work progress
+#### Managing work progress
 * Defining and scoping work to demonstrate regular progress throughout a sprint
 * Capturing timely review from colleagues
 * Managing stakeholders
 
 ### Design
-## User research
+#### User research
 * Designing various research activities to uncover user needs or motivations that will lead to data-informed avenues for recommendations
 * Able to cite various methods and determine which are appropriate for needs
 * Able to conduct/perform/facilitate various research or design methods
 * Able to synthesize data gathered from research in order to identify common themes
 * Integrating research and usability findings into regular sprint activities for consistent iteration
-### Information architecture 
+#### Information architecture 
 * Organizing, labeling, and designing navigation
-### Interaction design 
+#### Interaction design 
 * Using technology, communications, and visual design to create highly usable behaviors and features
 * Creating wireframes and user interface prototypes to test concepts before they’re built by developers
 * Understanding and applying best practices for interface design patterns
 * Designing responsive layouts and interactions
-### Design systems
+#### Design systems
 * Building, using, and maintaining style and pattern systems
 * Recognizing component and pattern architecture
 * Applying/translating existing components and styles to new designs
-### Facilitating design feedback
+#### Facilitating design feedback
 * Managing stakeholder vs user needs
 * Facilitating constructive conversations around a design solution with the greater team
-### Collaborating with content designers
+#### Collaborating with content designers
 * Using content models to design flexible, reusable templates
 * Identifying opportunities for UX writing and targeted microcopy 
-### Collaborating with front end developers
+#### Collaborating with front end developers
 * Communicating/discussing interactions, behaviors, and functionality of intended designs
 * Helping define MVP stages of design to implement in an agile, iterative way
 * Balancing technical complexity with usability and intuitive functionality
