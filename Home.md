@@ -27,33 +27,11 @@ Python
 * SQLAlchemy ORM
 * Celery framework
 
+### Front-end
+* JavaScript
+* How to manage the pattern library and add/edit/remove components, along with updating style dependencies from `fec-cms`
+* Differences between Django templates and Jinja templates, along with configuration and base template location hierarchy
 
-### Step 2: Hands On Execution
-![hands-on-execution](https://github.com/18F/fec-transition/blob/master/wiki/hands-on-execution.jpg)
-
-#### Core Team
-After shadowing the 18F product teams, the core team members will then become the primary leaders of the team.  Product prioritization, user research, usability testing and synthesis would be owned by the core team members.  The 18F folks that were serving in those roles would continue to be members of the team but now assume more of a support role for the core members.  The 18F developers would be taking their cue from the core team members.
-
-Also note that during this time, the PO team is now a integral part of the product team and stakeholders and the product team interact directly with each other.
-
-#### Development Team
-Another big piece of the puzzle is onboarding developers who will eventually replace the 18F developers.  Finding developers that can execute in an agile fashion is a key piece of the transition.  
-
-There are different vehicles that can be used to find developers depending on the long term goals of the FEC.
-- AgileBPA
-- Hiring as a Service
-- PIF model
-
-Whichever vehicle is chosen, once the developers are on board they will be embedded within the same 18F team and work closely with 18F developers to ensure a smooth technical handoff.
-
-### Step 3: Full Execution
-![full-execution](https://github.com/18F/fec-transition/blob/master/wiki/full-execution.jpg)
-
-Once the 18F product teams ramp down at the end of the engagement, the core team will then be leading a team comprised entirely of FEC folks and contractors.  During the first few <<X amount>> there should be an available set of 18F folks that the core team could consult with as they execute on the projects.
-
-### Proposed Durations of each Step
-|Step|Sprints|Duration|
-|---|---|---|
-|1. Training| 3-4 sprints | 1.5 - 2 months |
-|2. Hands On Execution | 4-6 sprints | 2-3 months |
-|3. Full Execution | 4-6 sprints | 2-3 months (advisory) |
+### Database/Back-end
+* SQL
+* PostgreSQL
