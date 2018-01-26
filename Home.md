@@ -112,3 +112,28 @@ Python
 * Provides continuous monitoring and alerting of FEC web properties
 * Please refer to this ticket for more details - https://github.com/18F/fec-transition/issues/138
 * New Relic needs to be purchased and it will require dedicated time to properly set up all pings and alerts 
+
+## Post-Migration Support
+Although the 18F-FEC project officially wraps up on March 31, 2018, there is a need to provide engineering and product support to the FEC team post-migration. 
+
+The purpose of the support agreement is twofold - provide “phone a friend” engineering support to the FEC dev team for when they need additional expertise to solve a problem and provide coaching/pairing to the FEC product team. 
+
+The support agreement is not intended for 18F team members to lead development work; rather FEC will lead all work and consult with 18F when they need assistance. The support agreement can also be used to support the FEC team while they onboard the senior/experienced Python and JavaScript developers.
+
+### Phase 1 (April - June 2018)
+#### Engineering
+* Two 18F developers
+* Capacity - full-time
+* Phone a friend support
+#### Product
+* One 18F Product Manager
+* Capacity - 2 hours/week
+* Coaching/weekly product sync
+
+### Phase 2 (July - September 2018)
+#### Engineering
+* Two 18F developers
+* Capacity - part-time
+* Phone a friend support
+
+
