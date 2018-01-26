@@ -86,7 +86,7 @@ Python
 * Pairing to ensure designs are understood and implemented as intended
 * Determine when and if new design patterns are necessary
 
-###Product
+### Product
 * Maintaining and iterating on product vision, strategy and roadmap
 * Develop and maintain a communication strategy supporting product goals
 * Managing the product backlog
@@ -94,3 +94,21 @@ Python
 * Prioritizing features, bugs, epics
 * Working within the timebox - ensuring that work gets done within the sprint 
 
+## Account Migration
+18F will transfer the following accounts to FEC.
+#### Cloud.gov - transfer complete
+
+#### AWS
+* Change ownership of account from 18F to FEC https://github.com/18F/fec-transition/issues/137 
+
+#### GitHub
+* Transfer ownership from 18F to FEC and setup deployment in each repo using circle https://github.com/18F/fec-transition/issues/155 
+* Procure private account for the accounts repo https://github.com/18F/fec-transition/issues/122 
+
+#### CircleCI
+* An open source free account can be used, but the 18F team will need to set it up. This work is included in the GitHub ownership transfer ticket (https://github.com/18F/fec-transition/issues/122 )
+
+#### New Relic
+* Provides continuous monitoring and alerting of FEC web properties
+* Please refer to this ticket for more details - https://github.com/18F/fec-transition/issues/138
+* New Relic needs to be purchased and it will require dedicated time to properly set up all pings and alerts 
