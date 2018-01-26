@@ -2,38 +2,31 @@
 
 This repo describes the final phase of the migration of FEC.gov from the 18F to the FEC team. It is intended to be a place where project participants can keep track of the overall migration project goals, training roadmap, milestones and and post-project support. It is also intended to be a project “home page” where members can access important and up to date project information.
 
-#Vision
+## Vision
 With the redesign of FEC.gov complete, the 18F and FEC teams are now focusing on the final phase of the project - migration. There are two priorities.
 * Priority 1 - transfer the knowledge, expertise and skills necessary to successfully own, manage and continue to grow FEC.gov moving forward from 18F to FEC. The focus is on mission critical skills to set-up the FEC team for success post-hand off.
 * Priority 2 - calibrate the training to align with FEC team’s bandwidth. The FEC team is not fully allocated to the website - they split their time between website and non-website responsibilities. In addition, many of them volunteered to work on the FEC.gov project because they were interested in the work. Therefore, we want to use training time wisely and efficiently to maximize success and minimize undue burden on the FEC team members. 
 
+## Goals
 
-**Product** : Responsible for defining the strategic vision of the product as well as driving the tactical execution in delivering those products to market.
+The FEC has the skills and expertise to continue user-focused, agile product delivery going forward, after 18F leaves.
 
-**Design** : Working to develop an intimate understanding of users needs and fleshing out the content and designs required to ensure the product meets those needs.
+## Training Roadmap
+The FEC team has made great strides in deepening their proficiency and experience in all functions - engineering, design, content and product. The training roadmap focuses on solidifying foundational knowledge, addressing skills gaps and highlighting additional training resources. Pairing/coaching will be the preferred method of training for mission-critical knowledge and skills gap training. 
 
-**Technical Lead** : As the FEC may have both internal developers as well as contracted developers; this role serves to provide technical oversight to the team.
+In addition, the FEC will hire 1 senior/experienced Python developer and 1 senior/experienced JavaScript developer per 18F’s recommendation. These positions will be brought on-board as quickly as possible so that their time overlaps with 18F’s. The on-boarding will be led by FEC (with support and coaching from 18F) and the addition of these developers will strengthen the FEC team.
 
-## Identifying the Core Team
 
-The following role description have been developed so that the FEC can evaluate which roles can be filled from folks already at the agency as opposed to those that should be filled externally.
+### Engineering
+Training is focused on Python, Javascript, SQL, Git and GitHub and Cloud.gov because they are considered foundational and critical to success. 18F recommends these five because they will equip any engineer to learn additional languages, find appropriate resources and be set to grow their skills.  
+* Back-end
+* ``Python
+``* Flask web framework``
+``* Django web framework``
+``* Wagtail CMS``
+``* SQLAlchemy ORM``
+``* Celery framework``
 
-[Content Role Description](https://github.com/18F/fec-transition/wiki/Content-Role-Description)
-
-[Design Role Description](https://github.com/18F/fec-transition/wiki/Design-Role-Description)
-
-[Product Role Description](https://github.com/18F/fec-transition/wiki/Product-Role-Description)
-
-[Technical Lead Role Description](https://github.com/18F/fec-transition/wiki/Technical-Role-Description)
-
-## Phases
-
-### Step 1: Training
-![training](https://github.com/18F/fec-transition/blob/master/wiki/training.jpg)
-
-Once the core team is identified, 18F will provide structured training to those folks in the various processes and skills needed to fulfill those roles.  In addition, those folks would also shadow the product teams for 2-3 sprints to see how those processes and skills are applied; and slowly take over some of the activities.
-
-During this phase (or even earlier), the developers that will replace the 18F developers should be identified and brought on board.  **Insert dev role/job description here**
 
 ### Step 2: Hands On Execution
 ![hands-on-execution](https://github.com/18F/fec-transition/blob/master/wiki/hands-on-execution.jpg)
