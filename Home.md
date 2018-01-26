@@ -2,16 +2,11 @@
 
 This repo describes the final phase of the migration of FEC.gov from the 18F to the FEC team. It is intended to be a place where project participants can keep track of the overall migration project goals, training roadmap, milestones and and post-project support. It is also intended to be a project “home page” where members can access important and up to date project information.
 
-## Current State and Vision - Core Team
-![current-state](https://github.com/18F/fec-transition/blob/master/wiki/current-state.jpg)
+#Vision
+With the redesign of FEC.gov complete, the 18F and FEC teams are now focusing on the final phase of the project - migration. There are two priorities.
+* Priority 1 - transfer the knowledge, expertise and skills necessary to successfully own, manage and continue to grow FEC.gov moving forward from 18F to FEC. The focus is on mission critical skills to set-up the FEC team for success post-hand off.
+* Priority 2 - calibrate the training to align with FEC team’s bandwidth. The FEC team is not fully allocated to the website - they split their time between website and non-website responsibilities. In addition, many of them volunteered to work on the FEC.gov project because they were interested in the work. Therefore, we want to use training time wisely and efficiently to maximize success and minimize undue burden on the FEC team members. 
 
-Currently, there is a Product Owner team made of folks from the FEC that serve as the primary contact to the 18F product teams.  This is a vital aspect of successful 18F engagements as they serve as the SMEs of the FEC and ensure decisive responses to questions the 18F product teams may have.  
-
-This single point of contact is crucial in an interagency collaboration. However, when transitioning back to the FEC, we look for this to change as we would want to reduce the layers between the product team and stakeholders.
-
-The vision is to transform the product owner team into a core team that is fully entrenched with the product team itself. 
-
-This core team would consist of:
 
 **Product** : Responsible for defining the strategic vision of the product as well as driving the tactical execution in delivering those products to market.
 
