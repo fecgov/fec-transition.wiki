@@ -1,10 +1,6 @@
-# Lasting Change
+# Overview
 
-Over the course of the past couple years 18F has been working with the FEC to redesign the user experience on fec.gov.  The project is nearing a point where the beta site will become the primary landing site for users as a much of the key functionality will be available on the new site.
-
-However, there will still be work left to be done and 18F will need to transition the work back to the FEC.  A critical component of this transition is ensuring that the FEC is in a position to continue the work 18F has started in delivering a user centered experience using open source technologies.
-
-This lasting change is only achievable a small step at a time.  In the following diagrams `Red` represents folks from the FEC and `Blue` represents folks from 18F.
+This repo describes the final phase of the migration of FEC.gov from the 18F to the FEC team. It is intended to be a place where project participants can keep track of the overall migration project goals, training roadmap, milestones and and post-project support. It is also intended to be a project “home page” where members can access important and up to date project information.
 
 ## Current State and Vision - Core Team
 ![current-state](https://github.com/18F/fec-transition/blob/master/wiki/current-state.jpg)
