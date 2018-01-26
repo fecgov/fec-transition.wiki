@@ -86,4 +86,11 @@ Python
 * Pairing to ensure designs are understood and implemented as intended
 * Determine when and if new design patterns are necessary
 
+###Product
+* Maintaining and iterating on product vision, strategy and roadmap
+* Develop and maintain a communication strategy supporting product goals
+* Managing the product backlog
+* Preparing for ceremonies - sprint planning, sprint retros, demo’s and PI planning
+* Prioritizing features, bugs, epics
+* Working within the timebox - ensuring that work gets done within the sprint 
 
